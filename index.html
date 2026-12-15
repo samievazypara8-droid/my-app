@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UrbanWear - Online Clothing Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>UrbanWear Clothing Store</h1>
+    <nav>
+      <a href="index.html">Shop</a>
+      <a href="register.html">Register</a>
+      <span id="cart-count">Cart: 0</span>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Featured Collection</h2>
+    <div id="product-list" class="grid">
+      <div class="card">
+        <h3>Classic Cotton T-Shirt</h3>
+        <p>Size: M | Color: White</p>
+        <p class="price">$19.99</p>
+        <button onclick="addToCart('Classic Cotton T-Shirt', 19.99)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <h3>Oversized Street Hoodie</h3>
+        <p>Size: L | Color: Black</p>
+        <p class="price">$45.00</p>
+        <button onclick="addToCart('Oversized Street Hoodie', 45.00)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <h3>Slim Fit Denim Jeans</h3>
+        <p>Size: 32 | Color: Dark Blue</p>
+        <p class="price">$55.00</p>
+        <button onclick="addToCart('Slim Fit Denim Jeans', 55.00)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <h3>Vintage Denim Jacket</h3>
+        <p>Size: M | Color: Light Wash</p>
+        <p class="price">$69.99</p>
+        <button onclick="addToCart('Vintage Denim Jacket', 69.99)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <h3>Cargo Jogger Pants</h3>
+        <p>Size: L | Color: Olive Green</p>
+        <p class="price">$39.50</p>
+        <button onclick="addToCart('Cargo Jogger Pants', 39.50)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <h3>Knitted Winter Sweater</h3>
+        <p>Size: M | Color: Navy</p>
+        <p class="price">$49.00</p>
+        <button onclick="addToCart('Knitted Winter Sweater', 49.00)">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/shop-api.js"></script>
+</body>
+</html>
